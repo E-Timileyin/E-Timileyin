@@ -8,11 +8,7 @@ I work in Go and TypeScript, with PostgreSQL, Redis and Docker underneath. I car
 
 ## Selected work
 
-**[SkillIsle](https://skillisle.com)** · Full-stack developer · Go (Chi), PostgreSQL, Next.js, Phaser,Asynq, Prometheus etc
-
-A gamified learning platform for learners with special educational needs and disabilities (SEND): multiplayer games, parent and educator dashboards, analytics, Stripe billing and Google OAuth/OTP sign-in, deployed with Docker, CI/CD, Vercel and a VPS. **Why it matters:** parents and educators can see how a learner is actually doing, and scoring runs on the server, so the results can be trusted.
-
-**[Favoured Homes](https://favoured-homes.vercel.app)** · Client project · Node.js, TypeScript, Hono, Drizzle, PostgreSQL, Redis, Next.js
+**[Favoured Homes](https://favoured-homes.vercel.app)**  · Node.js, TypeScript, Hono, Drizzle, PostgreSQL, Redis, Next.js
 
 A direct-booking platform for Favoured Properties Ltd, a short-stay rental operator in Manchester and Bolton: guest site, booking flow and an admin dashboard on a Hono API. **Why it matters:** guests book direct instead of through marketplaces, so the operator avoids their fees. The channel manager sits behind a port/adapter layer, so Smoobu can be swapped for Beds24 without touching booking logic.
 
