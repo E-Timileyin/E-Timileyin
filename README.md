@@ -24,13 +24,14 @@ I build APIs and backend systems with Go and TypeScript, and work on system desi
 - Design for real operating conditions, including low bandwidth and operational recovery.
 - Prefer systems that are easy to understand, verify and maintain.
 
-## Where I work
+## Where I have worked
 
-| Company / project | Role | Period |
+| Company | Role | Period |
 | --- | --- | --- |
-| Reeddi | Software engineer | Present |
-| Favoured Properties Ltd | Contract full-stack engineer | Present |
-| Believers Tech Expo | Community software contributor | Present |
+| Reeddi | Software Engineer: PLUCK sales-agent training and operational systems | Present |
+| Knurb | Software Engineer (contract): internal systems and digital products | Contract |
+| Favoured Properties Ltd | Contract Full-Stack Engineer: direct-booking platform | Present |
+| Believers Tech Expo | Community Software Contributor: operations platform | Present |
 
 ## Stack
 
