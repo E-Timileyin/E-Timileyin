@@ -28,7 +28,7 @@ I build APIs and backend systems with Go and TypeScript, and work on system desi
 
 | Company | Role | Period |
 | --- | --- | --- |
-| Reeddi | Software Engineer: PLUCK sales-agent training and operational systems | Present |
+| Reeddi | Software Engineer: operational systems | Present |
 | Knurb | Software Engineer (contract): internal systems and digital products | Contract |
 | Favoured Properties Ltd | Contract Full-Stack Engineer: direct-booking platform | Present |
 | Believers Tech Expo | Community Software Contributor: operations platform | Present |
